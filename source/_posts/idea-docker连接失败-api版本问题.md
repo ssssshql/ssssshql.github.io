@@ -22,7 +22,7 @@ tags: [IDEA, Docker, 故障排查]
 
 2. 进入 **Docker Engine** 设置页
 
-   ![image-20260414151857281](https://picgo.19991029.xyz/image-20260414151857281.png)
+   ![image-20260414151857281](https://picgo.sinuw.com/image-20260414151857281.png)
 
 3. 在 JSON 配置中添加：
    ```json

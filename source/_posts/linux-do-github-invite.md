@@ -29,7 +29,7 @@ categories: [技术]
 
 > 💡 提示：领取前记得先把 VPN 关掉，确保是国内的 IP，不然大概率会失败。
 
-![image-20260413011335938](https://picgo.19991029.xyz/image-20260413011335938.png)
+![image-20260413011335938](https://picgo.sinuw.com/image-20260413011335938.png)
 
 ## 总结
 

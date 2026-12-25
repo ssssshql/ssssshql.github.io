@@ -10,7 +10,7 @@ tags: [iOS, 调试, 日志]
 
 访问官网下载克魔工具：https://www.keymob.com/index.html
 
-![image-20260401175858491](https://picgo.19991029.xyz/image-20260401175858491.png)
+![image-20260401175858491](https://picgo.sinuw.com/image-20260401175858491.png)
 
 ## 连接设备
 
@@ -18,7 +18,7 @@ tags: [iOS, 调试, 日志]
 2. 在 iPhone 上信任该电脑
 3. 打开克魔，等待识别设备
 
-![image-20260401175925481](https://picgo.19991029.xyz/image-20260401175925481.png)
+![image-20260401175925481](https://picgo.sinuw.com/image-20260401175925481.png)
 
 ## 查看实时日志
 
@@ -26,13 +26,13 @@ tags: [iOS, 调试, 日志]
 
 点击「实时日志」，即可看到设备上所有应用的日志输出。
 
-![image-20260401175944537](https://picgo.19991029.xyz/image-20260401175944537.png)
+![image-20260401175944537](https://picgo.sinuw.com/image-20260401175944537.png)
 
 ### 过滤指定应用日志
 
 在应用列表中选择目标应用，只查看该应用的日志信息：
 
-![image-20260401180009004](https://picgo.19991029.xyz/image-20260401180009004.png)
+![image-20260401180009004](https://picgo.sinuw.com/image-20260401180009004.png)
 
 ## 日志功能
 

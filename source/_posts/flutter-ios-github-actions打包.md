@@ -17,13 +17,13 @@ tags: [Flutter, iOS, GitHub Actions]
 
 打开 appuploader，创建 Bundle ID，需要与 Flutter 项目中的 `bundle identifier` 保持一致。
 
-![image-20260401175159600](https://picgo.19991029.xyz/image-20260401175159600.png)
+![image-20260401175159600](https://picgo.sinuw.com/image-20260401175159600.png)
 
 ### 生成证书
 
 在 appuploader 中创建开发证书或发布证书：
 
-![image-20260401175212136](https://picgo.19991029.xyz/image-20260401175212136.png)
+![image-20260401175212136](https://picgo.sinuw.com/image-20260401175212136.png)
 
 ### 获取设备 UDID
 
@@ -33,14 +33,14 @@ https://www.pgyer.com/tools/udid
 
 使用 iOS 设备访问该链接，按照提示安装描述文件后即可获取设备的 UDID。
 
-![image-20260401175444352](https://picgo.19991029.xyz/image-20260401175444352.png)
+![image-20260401175444352](https://picgo.sinuw.com/image-20260401175444352.png)
 
 
 ### 创建描述文件
 
 在 appuploader 中根据证书类型创建对应的描述文件（Provisioning Profile），添加测试设备。
 
-![image-20260401175221588](https://picgo.19991029.xyz/image-20260401175221588.png)
+![image-20260401175221588](https://picgo.sinuw.com/image-20260401175221588.png)
 
 ## 二、配置 GitHub Actions
 

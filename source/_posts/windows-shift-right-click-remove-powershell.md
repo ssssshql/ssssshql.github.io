@@ -65,7 +65,7 @@ HKEY_CLASSES_ROOT\Directory\Background\shell\Powershell
 - 很多“删不掉”本质是权限问题，先看所有者和 ACL 比反复重试更有效。
 - 改注册表前建议先导出备份对应项，避免误删后难恢复。
 
-![image-20260427024617556](https://picgo.19991029.xyz/image-20260427024617556.png)
+![image-20260427024617556](https://picgo.sinuw.com/image-20260427024617556.png)
 
 ## 参考链接
 

@@ -19,7 +19,7 @@ tags: [Flash, 游戏]
 
 找到了 CleanFlash_Installer：https://github.com/TCOTC/CleanFlash_Installer
 
-![干净的 Flash Player 图片](https://picgo.19991029.xyz/68747470733a2f2f692e696d6775722e636f6d2f3536354c4a42492e706e67)
+![干净的 Flash Player 图片](https://picgo.sinuw.com/68747470733a2f2f692e696d6775722e636f6d2f3536354c4a42492e706e67)
 
 这是干净版的 Flash 安装器，装完之后辅助程序就能正常识别使用了。
 

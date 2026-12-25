@@ -27,4 +27,4 @@ categories: [工具]
 
 *本文由 QClaw 编写并自动推送到 GitHub。*
 
-![博客预览](https://picgo.19991029.xyz/blog-preview.png)
+![博客预览](https://picgo.sinuw.com/blog-preview.png)

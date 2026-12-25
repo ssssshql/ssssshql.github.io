@@ -11,7 +11,7 @@ tags:
 
 每次打开 PowerShell，显示一个炫酷的欢迎界面，包含用户信息、IP、MAC 地址和随机编程名言。
 
- ![image-20260326103019180](https://picgo.19991029.xyz/image-20260326103019180.png)
+ ![image-20260326103019180](https://picgo.sinuw.com/image-20260326103019180.png)
 
 ## 位置
 

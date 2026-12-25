@@ -7,7 +7,7 @@ categories: [hexo]
 
 最近公司比较闲，又折腾起 hexo 来了。发现在 Android 上没有什么好用的写博客工具，索性用 Flutter 撸了一个，支持仓库的推拉和文章的增删改查。
 
-![](https://picgo.19991029.xyz/%E8%90%BD%E5%9C%B0%E9%A1%B5.png)
+![](https://picgo.sinuw.com/%E8%90%BD%E5%9C%B0%E9%A1%B5.png)
 
 ## 使用演示
 
@@ -26,7 +26,7 @@ categories: [hexo]
 
 新增、修改、删除文章后推送，等待 GitHub Actions 自动部署即可。
 
-<img src="https://picgo.19991029.xyz/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260327222012_53_2.jpg" alt="微信图片_20260327222012_53_2" style="zoom:15%;" /> <img src="https://picgo.19991029.xyz/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260327222013_54_2.jpg" alt="微信图片_20260327222013_54_2" style="zoom:15%;" /> <img src="https://picgo.19991029.xyz/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260327222013_55_2.jpg" alt="微信图片_20260327222013_55_2" style="zoom:15%;" />  
+<img src="https://picgo.sinuw.com/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260327222012_53_2.jpg" alt="微信图片_20260327222012_53_2" style="zoom:15%;" /> <img src="https://picgo.sinuw.com/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260327222013_54_2.jpg" alt="微信图片_20260327222013_54_2" style="zoom:15%;" /> <img src="https://picgo.sinuw.com/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260327222013_55_2.jpg" alt="微信图片_20260327222013_55_2" style="zoom:15%;" />  
 
 ## 关于项目
 

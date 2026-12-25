@@ -27,7 +27,7 @@ categories:
 
 这一步的作用是让该子域名直接解析到优选节点 IP。
 
-![](https://picgo.19991029.xyz/image-20260424152509283.png)
+![](https://picgo.sinuw.com/image-20260424152509283.png)
 
 ---
 
@@ -42,7 +42,7 @@ categories:
     *   **Hostname**: `nas.19991029.xyz`
     *   **Service**: `http://localhost:38448`（此处必须包含完整的服务端口）。
 
-![](https://picgo.19991029.xyz/image-20260424152705344.png)
+![](https://picgo.sinuw.com/image-20260424152705344.png)
 
 ---
 
@@ -56,7 +56,7 @@ categories:
 
 通过这种配置，流量会先解析到优选 IP，然后由 Cloudflare 节点接管。
 
-![](https://picgo.19991029.xyz/image-20260424152747794.png)
+![](https://picgo.sinuw.com/image-20260424152747794.png)
 
 ---
 
@@ -70,7 +70,7 @@ categories:
 2.  **添加自定义主机名**：添加 `nas.19991029.xyz`（如使用泛域名，可填入 `*.19991029.xyz`）。
 3.  **验证所有权**：根据提示在 `19991029.xyz` 侧添加对应的 TXT 记录，直到证书和主机名状态变为 **Active**。
 
-![](https://picgo.19991029.xyz/image-20260424152841755.png)
+![](https://picgo.sinuw.com/image-20260424152841755.png)
 
 ---
 
@@ -84,7 +84,7 @@ categories:
 
 经实测，优化后 Tunnel 的平均访问延迟均能稳定在 **150ms** 左右。
 
-![image-20260424153853562](https://picgo.19991029.xyz/image-20260424153853562.png)
+![image-20260424153853562](https://picgo.sinuw.com/image-20260424153853562.png)
 
 ---
 *记录于 2026-04-24，方案验证有效。*

@@ -22,7 +22,7 @@ categories:
 winget install --id Microsoft.PowerShell --source winget
 ```
 
-![image-20260422225549228](https://picgo.19991029.xyz/image-20260422225549228.png)
+![image-20260422225549228](https://picgo.sinuw.com/image-20260422225549228.png)
 
 ### 2. 安装 Oh My Posh
 这是终端美化的灵魂。
@@ -40,7 +40,7 @@ Oh My Posh 需要 Nerd Fonts 才能显示那些酷炫的小图标。建议安装
 oh-my-posh font install
 ```
 
-![image-20260422225647419](https://picgo.19991029.xyz/image-20260422225647419.png)
+![image-20260422225647419](https://picgo.sinuw.com/image-20260422225647419.png)
 
 ### 3. 配置 $PROFILE
 安装完还得让 PowerShell 启动时自动加载。
@@ -72,7 +72,7 @@ fastfetch
 ### 5. 最终效果展示
 现在打开 Windows Terminal，选择 PowerShell 7。
 
-![2b49b5edb1bcbe30cc7a7f49554e0b92](https://picgo.19991029.xyz/2b49b5edb1bcbe30cc7a7f49554e0b92.png)
+![2b49b5edb1bcbe30cc7a7f49554e0b92](https://picgo.sinuw.com/2b49b5edb1bcbe30cc7a7f49554e0b92.png)
 
 **总结：**
 - **PowerShell 7**：底层。

@@ -62,4 +62,4 @@ Read-Host "`n按回车退出"
 - 修改 switch 里的代码实现不同功能
 - 适合自动化运维场景
 
-![image-20260326104818559](https://picgo.19991029.xyz/image-20260326104818559.png)
+![image-20260326104818559](https://picgo.sinuw.com/image-20260326104818559.png)
